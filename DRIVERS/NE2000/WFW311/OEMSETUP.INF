@@ -1,0 +1,15 @@
+;RTL8029 OEMSETUP.INF File:
+
+[netcard]
+RTL8029="RealTek 8029 (REALPCI)",000,ndis,ethernet,0x07,rtl8029,rtl8029_nif
+
+
+[rtl8029]
+ndis2=8:PCIND.DOS
+ndis3=7:PCIND.386
+mlid=*:PCIODI.com
+
+[rtl8029_nif]
+drivername=PCIND$
+param=AdapterID,"Adpater's ID(required if multi-8029 used).",chars,40,@000000000000,0x32
+
